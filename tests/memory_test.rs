@@ -108,4 +108,19 @@ mod memory_test {
         println!("Len: {}, Cap: {}", s.len(), s.capacity());
     }
 
+    #[test]
+    fn memory_test_basic2(){
+        //基本类型一般就不用&和mut了他是零成本复制
+        //不用& mut维护基本类型的代码简洁性
+        //除非要修改引用指向的变量类似特殊理由操作
+        let a = 1;
+        pl(a);
+        println!("{}", a);
+
+    }
+
+    fn pl(a : i32){
+        println!("{}", a);
+    }
+
 }
